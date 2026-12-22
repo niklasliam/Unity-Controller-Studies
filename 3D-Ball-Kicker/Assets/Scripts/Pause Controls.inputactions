@@ -1,0 +1,45 @@
+{
+    "name": "Pause Controls",
+    "maps": [
+        {
+            "name": "Pause",
+            "id": "696e52cd-13d9-4d1d-90d9-1d1e5bc6f4e4",
+            "actions": [
+                {
+                    "name": "Pause Menu",
+                    "type": "Button",
+                    "id": "2e28a5cd-b7c7-46c2-a3a6-7313e1523991",
+                    "expectedControlType": "Button",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "0c4c1339-86cd-4bf8-8ade-2e5d667c407d",
+                    "path": "<Keyboard>/escape",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Pause Menu",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "1c96f9f3-91ae-437e-992a-99923861a63d",
+                    "path": "<Gamepad>/start",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Pause Menu",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
